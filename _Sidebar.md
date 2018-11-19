@@ -3,7 +3,7 @@
 
 Software and Hosting Sites used:
 
-* Angular
+* [Angular](www.angular.io)
 * [Github](www.github.com)
-* Mlab.com
+* [mLab ( MongoDb database)](www.mlab.com)
 
