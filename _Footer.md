@@ -1,0 +1,1 @@
+![](http://www.fashionforwardtrends.com/wp-content/uploads/2016/05/logo-avon.jpg)
