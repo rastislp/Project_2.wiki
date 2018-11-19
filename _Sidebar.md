@@ -1,1 +1,6 @@
-###  My application is proof of concept 3 tier Architecture and <p><font size="5" color="green">CR</font><font size="5" color="red">U</font><font size="5" color="green">D</font></p>
+###  My application is proof of concept 3 tier Architecture and **CR**u**D** functionality.
+
+
+Software and Sites used:
+* edew
+* edwed
