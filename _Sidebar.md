@@ -3,8 +3,8 @@
 
 Software and Hosting Sites used:
 
-* [NODE JS](http://www.nodejs.com)
-* [Angular](www.angular.io)
-* [Github](www.github.com)
-* [mLab ( MongoDb database)](www.mlab.com)
+* [NODE JS ](http://www.nodejs.com)
+* [Angular](http://www.angular.io)
+* [Github](http://www.github.com)
+* [mLab ( MongoDb database)](http://www.mlab.com)
 
